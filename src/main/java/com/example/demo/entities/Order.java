@@ -43,7 +43,7 @@ public class Order {
 	@ManyToOne
 	@JoinColumn(name="customer_id")
 	@JsonIgnoreProperties("order")
-	Customer customer ;
+	User customer ;
 	
 	@Column(name="total_amount")
 	long total_amount;

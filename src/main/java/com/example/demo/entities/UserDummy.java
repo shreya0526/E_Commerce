@@ -1,6 +1,6 @@
 package com.example.demo.entities;
 
-public class CustomerDummy {
+public class UserDummy {
 
     String firstname;
      String lastname;
@@ -9,11 +9,11 @@ public class CustomerDummy {
     String address;
      String phonenumber;
 
-    public CustomerDummy() {
+    public UserDummy() {
         super();
     }
 
-    public CustomerDummy(String firstname, String lastname, String email, String password, String address, String phonenumber) {
+    public UserDummy(String firstname, String lastname, String email, String password, String address, String phonenumber) {
         this.firstname = firstname;
         this.lastname = lastname;
         this.email = email;
